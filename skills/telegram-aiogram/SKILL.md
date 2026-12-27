@@ -1,6 +1,6 @@
 ---
 name: telegram-aiogram
-description: Complete architecture, SDK reference, Router tree and dependency injection, Magic Filters (F), typed Pydantic CallbackData, FSMContext with RedisStorage, outer and inner BaseMiddleware, Bot API 10.5 Rich Messages and styled buttons, MediaGroupBuilder, Stars payments, and aiohttp webhooks for aiogram v3 (v3.34+). Use whenever building, debugging, upgrading, or migrating Telegram bots with aiogram v3.
+description: Complete architecture, SDK reference, Router tree and dependency injection, Magic Filters (F), typed Pydantic CallbackData, FSMContext with RedisStorage, outer and inner BaseMiddleware, Bot API 10.5 Rich Messages and styled buttons, MediaGroupBuilder, Stars payments, inline mode, Telegram Business, forum topics, i18n, pytest testing, and aiohttp webhooks for aiogram v3 (v3.34+). Use whenever building, debugging, upgrading, or migrating Telegram bots with aiogram v3.
 license: MIT
 ---
 # aiogram v3 - Complete Bot Engineering Guide
@@ -13,6 +13,7 @@ Master engineering guide for building, architecting, and operating production Te
 2. `references/sdk-filters-keyboards-rich.md`: All 30+ `Router` observers, `resolve_used_update_types()`, Magic Filters (`F`), `Command`/`CommandStart(deep_link=True)`, `ChatMemberUpdatedFilter`, `BaseFilter`, `InlineKeyboardBuilder`, typed `CallbackData`, and Bot API 9.4-10.5 styled buttons & `send_rich_message`.
 3. `references/fsm-middlewares-media-payments.md`: `FSMContext`, `StatesGroup`, `MemoryStorage` vs `RedisStorage` + `RedisEventIsolation`, outer vs inner `BaseMiddleware`, `FSInputFile`/`URLInputFile`/`BufferedInputFile`, `MediaGroupBuilder`, Stars (`XTR`), and `aiogram.exceptions` + `ErrorEvent`.
 4. `references/production-patterns-and-webhooks.md`: Runnable templates for modular `Router` architecture, FSM wizard, forced subscription + `chat_join_request` + `chat_member`, flood-safe broadcast, `SimpleRequestHandler` / `TokenBasedRequestHandler` webhooks, and practitioner traps.
+5. `references/complete-api-reference.md`: Categorized full `Bot` method catalog plus runnable examples for Inline Mode, Telegram Business, Forum Topics, Paid Media & Gifts, Reactions & Boosts, `aiogram.utils.i18n`, and `pytest-asyncio` testing.
 
 ## Architectural Decision Matrix
 

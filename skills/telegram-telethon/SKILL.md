@@ -1,6 +1,6 @@
 ---
 name: telegram-telethon
-description: Complete architecture, MTProto SDK reference, Telethon v1.46 (Layer 233) TelegramClient lifecycle, SQLiteSession and StringSession, Connection modes and python-socks proxies, events system and client.conversation wizards, Button style and HTML formatting, raw TL functions/types, cryptg acceleration, entity cache, and production patterns. Use whenever building, debugging, or migrating Telegram bots or userbots with Telethon.
+description: Complete architecture, MTProto SDK reference, Telethon v1.46 (Layer 233) TelegramClient lifecycle, SQLiteSession and StringSession, Connection modes and python-socks proxies, events system and client.conversation wizards, Button style and HTML formatting, history/participant iteration, moderation, inline mode, raw TL functions/types, cryptg acceleration, entity cache, and production patterns. Use whenever building, debugging, or migrating Telegram bots or userbots with Telethon.
 license: MIT
 ---
 # Telethon - Complete MTProto Engineering Guide
@@ -13,6 +13,7 @@ Master engineering guide for building, debugging, and operating Telegram bots an
 2. `references/sdk-events-conversations-buttons.md`: Complete `telethon.events` reference (`NewMessage`, `CallbackQuery`, `Album`, `ChatAction`, `Raw`), `events.StopPropagation`, `@events.register` modular handlers, `client.conversation()` wizard API, `Button` (`style`/`icon` in v1.43+), and HTML formatting (`<tg-emoji>`, expandable `<blockquote>`).
 3. `references/raw-tl-media-entities.md`: High-level `TelegramClient` methods (`send_message`, `send_file`, `download_media`, `iter_messages`, `iter_participants`, `get_input_entity`, `edit_admin`, `edit_permissions`), raw TL API (`functions.*`, `types.*`), `utils.get_peer_id`/`pack_bot_file_id`, and `telethon.errors`.
 4. `references/production-patterns-and-traps.md`: Runnable templates for bot vs userbot, modular handlers, `conversation()` wizard, `events.Album`, forced subscription + `events.Raw(types.UpdateBotChatInviteRequester)`, flood-safe broadcast, and practitioner traps.
+5. `references/complete-api-reference.md`: Categorized full `TelegramClient` method catalog plus runnable examples for history/search/participant iteration, group & channel moderation, inline mode, raw TL Layer 233 (reactions, forum topics, boosts, bot commands), takeout, and proxies.
 
 ## Architectural Decision Matrix
 

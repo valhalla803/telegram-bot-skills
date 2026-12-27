@@ -1,6 +1,6 @@
 ---
 name: telegram-telebot
-description: Complete architecture, SDK reference, sync TeleBot and async AsyncTeleBot patterns, Bot API 10.5 Rich Messages and styled buttons, custom filters, class-based FSM with Redis/Pickle/Memory storage, middlewares, media/albums, Stars payments, and FastAPI/uvicorn webhooks for pyTelegramBotAPI (telebot v4.38+). Use whenever building, debugging, upgrading, or migrating Telegram bots with pyTelegramBotAPI or import telebot.
+description: Complete architecture, SDK reference, sync TeleBot and async AsyncTeleBot patterns, Bot API 10.5 Rich Messages and styled buttons, custom filters, class-based FSM with Redis/Pickle/Memory storage, middlewares, media/albums, Stars payments, inline mode, Telegram Business, forum topics, reactions/boosts, and FastAPI/uvicorn webhooks for pyTelegramBotAPI (telebot v4.38+). Use whenever building, debugging, upgrading, or migrating Telegram bots with pyTelegramBotAPI or import telebot.
 license: MIT
 ---
 # pyTelegramBotAPI (telebot) - Complete Bot Engineering Guide
@@ -13,6 +13,7 @@ Master engineering guide for building, debugging, and operating production Teleg
 2. `references/sdk-handlers-filters-keyboards.md`: Exact `TeleBot` init parameters, all 30+ handler decorators, `allowed_updates`, built-in & custom filters (`SimpleCustomFilter`, `AdvancedCustomFilter`, `StateFilter`), `InlineKeyboardMarkup`, `quick_markup`, `CallbackData`, and Bot API 9.4-10.5 styled buttons & `send_rich_message`.
 3. `references/fsm-middlewares-media-payments.md`: Class-based FSM (`StatesGroup`, `State`, `StateContext`, `StateMiddleware`, `StateRedisStorage`), `BaseMiddleware` (`use_class_middlewares=True`), `InputFile`/`InputMedia*`/`send_media_group`, Telegram Stars (`XTR`), and `ApiTelegramException` error handling.
 4. `references/production-patterns-and-webhooks.md`: Runnable templates for minimal bot, modular handlers, FSM wizard, forced subscription + `chat_join_request` + `chat_member`, flood-safe broadcast, FastAPI/uvicorn webhooks, and practitioner traps.
+5. `references/complete-api-reference.md`: Categorized full `TeleBot`/`AsyncTeleBot` method catalog plus runnable examples for Inline Mode, Telegram Business, Forum Topics, Paid Media & Gifts, Reactions & Boosts, and scoped Bot Commands.
 
 ## Architectural Decision Matrix
 

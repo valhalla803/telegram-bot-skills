@@ -1,6 +1,6 @@
 ---
 name: telegram-pyrogram-kurigram
-description: Complete architecture, MTProto SDK reference, Kurigram v2.2.28 (Layer 233) vs legacy Pyrogram v2.0.106 guide, Client lifecycle, plugins auto-loader, compose multi-client, 34 handlers, filters, ButtonStyle and send_rich_message, raw MTProto invoke, kuricrypt acceleration, and session/FloodWait production patterns. Use whenever building, debugging, or migrating Telegram bots or userbots with Pyrogram, Kurigram, or import pyrogram.
+description: Complete architecture, MTProto SDK reference, Kurigram v2.2.28 (Layer 233) vs legacy Pyrogram v2.0.106 guide, Client lifecycle, plugins auto-loader, compose multi-client, 34 handlers, filters, ButtonStyle and send_rich_message, history/member iteration, moderation, forum topics, inline mode, stories/gifts, raw MTProto invoke, kuricrypt acceleration, and session/FloodWait production patterns. Use whenever building, debugging, or migrating Telegram bots or userbots with Pyrogram, Kurigram, or import pyrogram.
 license: MIT
 ---
 # Pyrogram & Kurigram - Complete MTProto Engineering Guide
@@ -13,6 +13,7 @@ Master engineering guide for building, migrating, and operating Telegram bots an
 2. `references/sdk-handlers-filters-keyboards.md`: All 34 Kurigram handlers, multi-group dispatch (`group=`), `StopPropagation`/`ContinuePropagation`, built-in & custom `filters.create`, `InlineKeyboardMarkup`/`ButtonStyle`/`copy_text`, `send_rich_message`, and conversation add-ons (`pyroflow`, `kurigram-addons`, `patchpyro`).
 3. `references/raw-mtproto-media-sessions.md`: Media upload/download with `progress` & `StopTransmission`, `stream_media`, `pathlib.Path` support, peer resolution (`resolve_peer`, `get_dialogs`), raw MTProto (`raw.functions.*`, `raw.types.*`, `client.invoke()`), and `pyrogram.errors` (`FloodWait`, `RPCError.parameter`/`raw_error`).
 4. `references/production-patterns-and-traps.md`: Runnable examples for modular `plugins` bot, multi-client `compose()` userbot, custom filter + `StopPropagation`, forced subscription + `ChatJoinRequest`, flood-safe broadcast, and practitioner traps.
+5. `references/complete-api-reference.md`: Categorized full `Client` method catalog plus runnable examples for history/member/dialog iteration, group/channel moderation (`ChatPermissions`/`ChatPrivileges`), forum topics, inline mode, reactions, stories, paid media/gifts, and proxies.
 
 ## Architectural Decision Matrix
 
